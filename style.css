@@ -1,0 +1,1439 @@
+/* =================================
+WISTORIA COOPERATION
+PREMIUM DARK TECH DESIGN
+================================= */
+
+/* 1. COLOR VARIABLES */
+:root {
+--navy: #080B14;
+--navy-light: #101827;
+--orange: #FF873D;
+--cyan: #36E6D0;
+--white: #FFFFFF;
+--text: #E5E7EB;
+--muted: #AAB4C3;
+}
+
+/* 2. GLOBAL SETTINGS */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: 'Segoe UI', Arial, sans-serif;
+line-height: 1.7;
+background: var(--navy);
+color: var(--text);
+overflow-x: hidden;
+}
+
+/* 3. HEADER */
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 8%;
+position: sticky;
+top: 0;
+z-index: 1000;
+
+background: rgba(8, 11, 20, 0.92);
+backdrop-filter: blur(15px);
+
+border-bottom: 1px solid rgba(54, 230, 208, 0.15);
+
+}
+
+/* 4. LOGO */
+header h2 {
+color: var(--orange);
+font-size: 38px;
+font-weight: 800;
+letter-spacing: 3px;
+text-shadow: 0 0 15px rgba(255, 135, 61, 0.3);
+}
+
+/* 5. NAVIGATION */
+nav {
+display: flex;
+align-items: center;
+gap: 30px;
+}
+
+nav a {
+color: var(--cyan);
+text-decoration: none;
+font-size: 17px;
+font-weight: 600;
+transition: 0.3s ease;
+}
+
+nav a:hover {
+color: var(--orange);
+text-shadow: 0 0 12px var(--orange);
+}
+
+/* 6. HERO SECTION */
+.hero {
+min-height: 85vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 80px 10%;
+
+background:
+    radial-gradient(
+        circle at 50% 40%,
+        rgba(54, 230, 208, 0.12),
+        transparent 55%
+    ),
+    linear-gradient(135deg, #080B14, #101827);
+
+position: relative;
+
+}
+
+/* HERO HEADING */
+.hero h1 {
+font-size: clamp(35px, 6vw, 65px);
+color: var(--white);
+font-weight: 800;
+line-height: 1.2;
+margin-bottom: 20px;
+}
+
+.hero h1 span {
+color: var(--orange);
+text-shadow: 0 0 20px rgba(255, 135, 61, 0.4);
+}
+
+/* HERO PARAGRAPH */
+.hero p {
+color: var(--muted);
+font-size: 19px;
+max-width: 650px;
+margin-bottom: 30px;
+}
+
+/* 7. BUTTONS */
+button,
+.btn {
+display: inline-block;
+padding: 14px 30px;
+background: var(--orange);
+color: var(--navy);
+border: none;
+border-radius: 6px;
+font-size: 16px;
+font-weight: 700;
+text-decoration: none;
+cursor: pointer;
+transition: 0.3s ease;
+}
+
+button:hover,
+.btn:hover {
+background: var(--cyan);
+box-shadow: 0 0 25px rgba(54, 230, 208, 0.4);
+transform: translateY(-3px);
+}
+
+/* 8. GENERAL SECTIONS */
+section {
+padding: 85px 8%;
+}
+
+section h2 {
+color: var(--orange);
+font-size: 35px;
+margin-bottom: 25px;
+}
+
+section p {
+color: var(--muted);
+font-size: 17px;
+}
+
+/* 9. ABOUT SECTION */
+#about {
+background: var(--navy-light);
+text-align: center;
+}
+
+#about p {
+max-width: 800px;
+margin: auto;
+}
+
+/* 10. SERVICES SECTION */
+#services {
+background: var(--navy);
+text-align: center;
+}
+
+#services h2 {
+margin-bottom: 40px;
+}
+
+/* SERVICE CARDS */
+.service,
+.service-card {
+background: #131E30;
+padding: 30px;
+margin: 15px;
+border-radius: 12px;
+border: 1px solid rgba(54, 230, 208, 0.15);
+transition: 0.4s ease;
+}
+
+.service:hover,
+.service-card:hover {
+transform: translateY(-10px);
+border-color: var(--cyan);
+box-shadow: 0 0 25px rgba(54, 230, 208, 0.15);
+}
+
+.service h3,
+.service-card h3 {
+color: var(--cyan);
+font-size: 23px;
+margin-bottom: 12px;
+}
+
+/* SERVICE GRID */
+.services-container,
+.services-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 20px;
+}
+
+/* 11. CONTACT SECTION */
+#contact {
+background: var(--navy-light);
+text-align: center;
+}
+
+#contact a {
+color: var(--cyan);
+text-decoration: none;
+}
+
+#contact a:hover {
+color: var(--orange);
+}
+
+/* CONTACT FORM */
+input,
+textarea {
+width: 100%;
+padding: 15px;
+margin: 10px 0;
+background: #080B14;
+color: var(--white);
+border: 1px solid #26364D;
+border-radius: 6px;
+outline: none;
+}
+
+input:focus,
+textarea:focus {
+border-color: var(--cyan);
+box-shadow: 0 0 10px rgba(54, 230, 208, 0.2);
+}
+
+/* 12. FOOTER */
+footer {
+background: #05070D;
+color: var(--muted);
+text-align: center;
+padding: 25px;
+border-top: 1px solid rgba(54, 230, 208, 0.15);
+}
+
+/* 13. SMOOTH ANIMATIONS */
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(25px);
+}
+
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+}
+
+.hero h1,
+.hero p {
+animation: fadeIn 1s ease;
+}
+
+/* 14. MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px 5%;
+}
+
+header h2 {
+    font-size: 30px;
+}
+
+nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    font-size: 15px;
+    margin-left: 0;
+}
+
+.hero {
+    min-height: 70vh;
+    padding: 60px 6%;
+}
+
+.hero h1 {
+    font-size: 38px;
+}
+
+section {
+    padding: 60px 6%;
+}
+
+section h2 {
+    font-size: 29px;
+}
+
+}
+
+/* ===== WISTORIA DARK TECH FINAL TOUCH ===== */
+
+body {
+background: #080B14 !important;
+color: #FFFFFF;
+}
+
+.hero {
+background:
+radial-gradient(circle at center,
+rgba(54, 230, 208, 0.10),
+transparent 55%),
+#080B14 !important;
+}
+
+#about {
+background: #0D1422 !important;
+}
+
+#services {
+background: #080B14 !important;
+}
+
+#contact {
+background: #0D1422 !important;
+}
+
+section h2 {
+color: #FF873D;
+}
+
+section p {
+color: #AAB4C3;
+}
+
+.service,
+.service-card {
+background: linear-gradient(
+145deg,
+#151F31,
+#0B1220
+) !important;
+border: 1px solid rgba(54, 230, 208, 0.25);
+border-radius: 14px;
+padding: 30px;
+transition: 0.4s ease;
+}
+
+.service:hover,
+.service-card:hover {
+border-color: #36E6D0;
+box-shadow: 0 0 25px rgba(54, 230, 208, 0.2);
+transform: translateY(-8px);
+}
+
+footer {
+background: #05070D !important;
+color: #AAB4C3;
+}
+
+/* ===== PREMIUM SERVICE CARDS ===== */
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.service-card {
+    background: linear-gradient(
+        145deg,
+        #151F31,
+        #0B1220
+    );
+
+    padding: 35px;
+    border-radius: 15px;
+    text-align: left;
+
+    border: 1px solid rgba(54,230,208,0.2);
+
+    transition: 0.4s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #36E6D0;
+
+    box-shadow:
+        0 0 15px rgba(54,230,208,0.15),
+        0 0 35px rgba(54,230,208,0.08);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #36E6D0;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #AAB4C3;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== WHY CHOOSE WISTORIA ===== */
+
+#why-us {
+    background: #080B14;
+    text-align: center;
+}
+
+.why-intro {
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.why-card {
+    background: linear-gradient(
+        145deg,
+        #151F31,
+        #0B1220
+    );
+
+    padding: 35px;
+    border-radius: 15px;
+
+    border: 1px solid rgba(255,135,61,0.2);
+
+    transition: 0.4s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    border-color: #FF873D;
+
+    box-shadow:
+        0 0 25px rgba(255,135,61,0.15);
+}
+
+.why-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    color: #FF873D;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #AAB4C3;
+    line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+    .why-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== PREMIUM CONTACT SECTION ===== */
+
+#contact {
+    background: #0D1422;
+    text-align: center;
+}
+
+.contact-intro {
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.contact-container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 18px;
+
+    background: #080B14;
+    color: white;
+
+    border: 1px solid #26364D;
+    border-radius: 8px;
+
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #36E6D0;
+    box-shadow: 0 0 15px rgba(54,230,208,0.15);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    background: #FF873D;
+    color: #080B14;
+    padding: 17px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #36E6D0;
+    box-shadow: 0 0 20px rgba(54,230,208,0.3);
+    transform: translateY(-3px);
+}
+
+/* ===== WISTORIA PREMIUM FOOTER ===== */
+
+.main-footer {
+    background: #05070D;
+    padding: 65px 8% 20px;
+    border-top: 1px solid rgba(54,230,208,0.2);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-brand h2 {
+    color: #FF873D;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #AAB4C3;
+    max-width: 350px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    color: #36E6D0;
+    margin-bottom: 20px;
+}
+
+.footer-links a,
+.footer-social a {
+    display: block;
+    color: #AAB4C3;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+    color: #FF873D;
+    transform: translateX(5px);
+}
+
+.footer-bottom {
+    border-top: 1px solid #1C293B;
+    margin-top: 50px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #778397;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .main-footer {
+        padding: 45px 7% 20px;
+    }
+}
+
+
+You sent
+/* ===== FUTURISTIC HERO DESIGN ===== */
+
+.hero {
+    min-height: 90vh;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 80px 8%;
+
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            #142337 0%,
+            #080B14 65%
+        );
+}
+
+/* BACKGROUND GLOW */
+
+.hero-glow {
+    position: absolute;
+    width: 450px;
+    height: 450px;
+
+    background: #36E6D0;
+
+    filter: blur(180px);
+    opacity: 0.12;
+
+    top: 10%;
+    left: 35%;
+
+    animation: glowMove 6s infinite alternate;
+}
+
+@keyframes glowMove {
+    from {
+        transform: translate(-30px, -20px);
+    }
+
+    to {
+        transform: translate(40px, 40px);
+    }
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.hero-tag {
+    display: inline-block;
+
+    color: #36E6D0;
+    border: 1px solid rgba(54,230,208,0.4);
+
+    padding: 9px 18px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+}
+
+/* HERO TITLE */
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    font-weight: 800;
+    line-height: 1.15;
+
+    color: #FFFFFF;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #FF873D;
+
+    text-shadow:
+        0 0 15px rgba(255,135,61,0.4);
+}
+
+/* HERO DESCRIPTION */
+
+.hero-content p {
+    color: #AAB4C3;
+    font-size: 18px;
+
+    max-width: 680px;
+    margin: 0 auto 35px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.btn-outline {
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    border: 1px solid #36E6D0;
+    border-radius: 6px;
+
+    color: #36E6D0;
+    text-decoration: none;
+
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: #36E6D0;
+    color: #080B14;
+
+    box-shadow: 0 0 20px rgba(54,230,208,0.3);
+}
+
+/* BOTTOM LIGHT */
+
+.hero-bottom-line {
+    position: absolute;
+    bottom: 0;
+
+    width: 70%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #36E6D0,
+        #FF873D,
+        transparent
+    );
+
+    box-shadow: 0 0 15px #36E6D0;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero-tag {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+/* ===== FLOATING TECH PARTICLES ===== */
+
+.particles {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.particle {
+    position: absolute;
+    bottom: -20px;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+    background: #36E6D0;
+
+    box-shadow: 0 0 12px #36E6D0;
+
+    animation: particleFloat linear infinite;
+}
+
+.particle:nth-child(3n) {
+    background: #FF873D;
+    box-shadow: 0 0 12px #FF873D;
+}
+
+@keyframes particleFloat {
+    0% {
+        transform: translateY(0) scale(0.5);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-100vh) scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* ===== WISTORIA STATISTICS ===== */
+
+#statistics {
+    background: #0D1422;
+    text-align: center;
+}
+
+.stats-heading span {
+    color: #36E6D0;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.stats-heading h2 {
+    margin: 15px 0;
+}
+
+.stats-heading p {
+    margin-bottom: 45px;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.stat-card {
+    padding: 30px 15px;
+    background: #151F31;
+    border: 1px solid rgba(54,230,208,0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+    border-color: #FF873D;
+    box-shadow: 0 0 20px rgba(255,135,61,0.15);
+}
+
+.stat-card h3 {
+    font-size: 40px;
+    color: #FF873D;
+}
+
+.stat-card p {
+    color: #AAB4C3;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== WISTORIA PORTFOLIO ===== */
+
+#portfolio {
+    background: #080B14;
+    text-align: center;
+}
+
+.portfolio-heading span {
+    color: #36E6D0;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.portfolio-heading h2 {
+    margin: 15px 0;
+}
+
+.portfolio-heading p {
+    margin-bottom: 40px;
+}
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.project-card {
+    background: #111B2B;
+    border: 1px solid rgba(54,230,208,0.2);
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.4s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #36E6D0;
+    box-shadow: 0 0 25px rgba(54,230,208,0.12);
+}
+
+.project-visual {
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    background: linear-gradient(135deg,#172B40,#0B1220);
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info span {
+    color: #36E6D0;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.project-info h3 {
+    color: white;
+    margin: 12px 0;
+}
+
+.project-info p {
+    color: #AAB4C3;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.project-info a {
+    color: #FF873D;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-info a:hover {
+    color: #36E6D0;
+}
+
+@media (max-width: 850px) {
+    .portfolio-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .portfolio-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== WISTORIA MEDIA SHOWCASE ===== */
+
+#media {
+    background: #0D1422;
+    text-align: center;
+}
+
+.media-heading span {
+    color: #36E6D0;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.media-heading h2 {
+    margin: 15px 0;
+}
+
+.media-heading p {
+    margin-bottom: 40px;
+}
+
+.media-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.media-item {
+    background: #151F31;
+    border: 1px solid rgba(54,230,208,0.2);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.media-item:hover {
+    transform: translateY(-8px);
+    border-color: #36E6D0;
+    box-shadow: 0 0 20px rgba(54,230,208,0.15);
+}
+
+.media-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.media-item h3 {
+    color: #FF873D;
+    padding: 20px;
+}
+
+.video-showcase {
+    max-width: 900px;
+    margin: 70px auto 0;
+}
+
+.video-showcase video {
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid rgba(54,230,208,0.3);
+    background: #080B14;
+}
+
+.video-showcase h2 {
+    margin-bottom: 25px;
+}
+
+@media (max-width: 768px) {
+    .media-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-mark {
+    font-size: 32px;
+    font-weight: bold;
+    color: #36E6D0;
+    border: 2px solid #36E6D0;
+    padding: 5px 12px;
+    border-radius: 10px;
+    text-shadow: 0 0 12px #36E6D0;
+}
+
+.logo-text {
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo-text small {
+    display: block;
+    color: #FF873D;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.logo img {
+    width: 190px;
+    height: auto;
+    max-width: 75px;
+    object-fit: contain;
+    display: block;
+}
+
+/*WISTORIA SCROLL ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s case, transform 0.8s case;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-moion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+}
+
+/*BACK TO TOP BUTTON */
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #FF873D;
+    color: #080B14;
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 0 15px rgba(255, 135, 61, 0.5);
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background: #36E6D0;
+    transform: translateY(-5px);
+}
+
+/* WISTORIA LOADING SCREEN */
+
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #080B14;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    transition: opacity 0.7s ease, visibility 0.7s ease;
+    animation: loaderAutoHide 1s ease 4s forwards;
+}
+
+#loader img {
+    width: 190px;
+    margin-bottom: 30px;
+}
+
+.loader-circle {
+    width: 45px;
+    height: 45px;
+    border: 4px solid #1B2938;
+    border-top: 4px soild #36E6D0;
+    border-radius: 50%;
+    animation: loadingSpin 1s linear infinite;
+}
+
+#loader p {
+    color: #36E6D0;
+    margin-top: 20px;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+@keyframes loadingSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#loader.hide-loader {
+    opacity: 0;
+    visibility: hidden;
+}
+
+@keyframes loaderAutoHide {
+    0% {
+        opacity: 1;
+        visibility: visible;
+    }
+    99% {
+        opacity: 0;
+        visibility: visible;
+    }
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: #36E6D0;
+    border: 2px solid #36E6D0;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+@media(max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 768px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    nav a {
+        display: none;
+        width: 100%;
+    }
+
+    nav.menu-open a {
+        display: block;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* WISTORIA RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    section {
+        padding: 60px 20px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .services-grid,
+    .media-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .video-showcase video {
+        width: 100%;
+    }
+
+    .logo img {
+        width: 145px;
+    }
+
+}
+
+/* MOBILE HEADER ALIGNMENT */
+
+@media (max-width: 768px) {
+
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        padding: 15px 20px;
+    }
+
+    .logo img {
+        width: 145px;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background: #101827;
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+        z-index: 1000;
+    }
+
+    header nav.menu-open {
+        display: flex;
+    }
+
+    header nav a {
+        display: block;
+        color: #FFFFFF;
+        text-decoration: none;
+    }
+}
+
+/* FINAL MOBILE HEADER FIX */
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        height: 80px;
+        padding: 10px 20px;
+    }
+
+    header .logo {
+        margin: 0 auto 0 0;
+    }
+
+    header .logo img {
+        width: 145px;
+        max-height: 60px;
+    }
+
+    header .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        padding: 0;
+        margin-left: auto;
+        background: transparent;
+        color: #36E6D0;
+        border: 2px solid #36E6D0;
+        border-radius: 8px;
+        font-size: 25px;
+        line-height: 1;
+    }
+}
